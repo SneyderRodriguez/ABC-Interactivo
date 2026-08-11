@@ -1,0 +1,271 @@
+:root {
+    /* Texto / títulos */
+    --blanco: #FFFFFF;
+    /* Colores principales */
+    --rosa-anime: #FF6FAE;
+    --rosa-claro: #FFD1E1;
+    /* Azules */
+    --azul-anime: #5B7CFA;
+    --azul-profundo: #303B73;
+    /* Fondo general */
+    --fondo: #F8F7FC;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+* {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Nunito", sans-serif;
+    background-color: var(--fondo);
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: var(--azul-anime);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--blanco);
+    white-space: nowrap;
+}
+
+.progress {
+    font-size: 16px;
+    color: var(--blanco);
+    white-space: nowrap;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.filters button {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: var(--azul-profundo);
+    color: var(--blanco);
+}
+
+.filters button:hover {
+    background-color: var(--rosa-anime);
+}
+
+.cards {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    padding-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    flex: 1;
+}
+
+.card {
+    width: 100%;
+    height: 220px;
+    cursor: pointer;
+    perspective: 1000px;
+    background-color: var(--azul-profundo);
+    border-radius: 12px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s;
+    transform-style: preserve-3d;
+}
+
+.card.volteada .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-frente,
+.card-dorso {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    backface-visibility: hidden;
+}
+
+.card-frente h1 {
+    font-size: 70px;
+    background-color: var(--azul-profundo);
+}
+
+.card-dorso {
+    padding: 15px;
+    gap: 10px;
+    transform: rotateY(180deg);
+    background-color: var(--rosa-claro);
+}
+
+.card-dorso img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+
+.card-dorso h3 {
+    font-size: 20px;
+    color: var(--azul-profundo);
+    font-weight: 700;
+}
+
+.footerEquipo {
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    background-color: var(--azul-profundo);
+    color: var(--blanco);
+}
+
+.equipo {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.miembro {
+    padding: 5px;
+}
+
+.oculta {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 10px 20px;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .filters {
+        gap: 5px;
+    }
+
+    .filters button {
+        padding: 7px 12px;
+        font-size: 14px;
+    }
+
+    .progress {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        min-height: 70px;
+        padding: 10px 15px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .progress {
+        font-size: 14px;
+    }
+
+    .filters {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        padding: 5px 0;
+    }
+
+    .filters button {
+        flex: 1;
+        padding: 7px 8px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 8px 10px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .progress {
+        font-size: 13px;
+    }
+
+    .filters {
+        gap: 4px;
+    }
+
+    .filters button {
+        padding: 6px 5px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        padding-top: 110px;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        padding-top: 110px;
+    }
+}

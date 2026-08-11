@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abecedario Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            Abecedario Interactivo
+        </div>
+        <div class="filters">
+            <button class="active" onclick="filtrar('todas', this)">
+                Todas
+            </button>
+            <button onclick="filtrar('vocales', this)">
+                Vocales
+            </button>
+        </div>
+        <div class="progress">
+            Letras descubiertas:
+            <span id="contador">0</span>/26
+        </div>
+    </nav>
+    <main class="cards">
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>A</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Ardilla.png" alt="ardilla">
+                    <h3>Ardilla</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>B</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Ballena.png" alt="ballena">
+                    <h3>Ballena</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>C</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Conejo.png" alt="conejo">
+                    <h3>Conejo</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>D</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Delfín.png" alt="delfín">
+                    <h3>Delfín</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>E</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Elefante.png" alt="Elefante">
+                    <h3>Elefante</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>F</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Foca.png" alt="Foca">
+                    <h3>Foca</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>G</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Gato.png" alt="Gato">
+                    <h3>Gato</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>H</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Hormiga.png" alt="Hormiga">
+                    <h3>Hormiga</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>I</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Iguana.png" alt="Iguana">
+                    <h3>Iguana</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>J</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Jirafa.png" alt="Jirafa">
+                    <h3>Jirafa</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>K</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Koala.png" alt="Koala">
+                    <h3>Koala</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>L</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/León.png" alt="León">
+                    <h3>León</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>M</h1>
+                </div>
+                <div class="card-dorso">
+
+                    <img src="img/Mono.png" alt="Mono">
+                    <h3>Mono</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>N</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Nutria.png" alt="Nutria">
+                    <h3>Nutria</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="vocal" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>O</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Oveja.png" alt="Oveja">
+                    <h3>Oveja</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>P</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Pollo.png" alt="Pollo">
+                    <h3>Pollo</h3>
+                </div>
+            </div>
+        </div>
+        <div class='card' data-tipo='consonante' onclick='voltear(this)'>
+            <div class='card-inner'>
+                <div class='card-frente'>
+                    <h1>Q</h1>
+                </div>
+                <div class='card-dorso'>
+                    <img src='img/Queso.png' alt='Queso'>
+                    <h3>Queso</h3>
+                </div>
+            </div>
+        </div>
+        <div class='card' data-tipo='consonante' onclick='voltear(this)'>
+            <div class='card-inner'>
+                <div class='card-frente'>
+                    <h1>R</h1>
+                </div>
+                <div class='card-dorso'>
+                    <img src='img/Reno.png' alt='Reno'>
+                    <h3>Reno</h3>
+                </div>
+            </div>
+        </div>
+        <div class='card' data-tipo='consonante' onclick='voltear(this)'>
+            <div class='card-inner'>
+                <div class='card-frente'>
+                    <h1>S</h1>
+                </div>
+                <div class='card-dorso'>
+                    <img src='img/Sapo.png' alt='Sapo'>
+                    <h3>Sapo</h3>
+                </div>
+            </div>
+        </div>
+        <div class='card' data-tipo='consonante' onclick='voltear(this)'>
+            <div class='card-inner'>
+                <div class='card-frente'>
+                    <h1>T</h1>
+                </div>
+                <div class='card-dorso'>
+                    <img src='img/Tortuga.png' alt='Tortuga'>
+                    <h3>Tortuga</h3>
+                </div>
+            </div>
+        </div>
+        <div class='card' data-tipo='vocal' onclick='voltear(this)'>
+            <div class='card-inner'>
+                <div class='card-frente'>
+                    <h1>U</h1>
+                </div>
+                <div class='card-dorso'>
+                    <img src='img/Uva.png' alt='Uva'>
+                    <h3>Uva</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>V</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Vaca.png" alt="Vaca">
+                    <h3>Vaca</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>W</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Waffle.png" alt="Waffle">
+                    <h3>Waffle</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>X</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Xilófono.png" alt="Xilófono">
+                    <h3>Xilófono</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>Y</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Yogurt.png" alt="Yogurt">
+                    <h3>Yogurt</h3>
+                </div>
+            </div>
+        </div>
+        <div class="card" data-tipo="consonante" onclick="voltear(this)">
+            <div class="card-inner">
+                <div class="card-frente">
+                    <h1>Z</h1>
+                </div>
+                <div class="card-dorso">
+                    <img src="img/Zorro.png" alt="Zorro">
+                    <h3>Zorro</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footerEquipo">
+        <h3>Equipo 6</h3>
+        <div class="equipo">
+            <span class="miembro">
+                Lina Lizeth Londoño Marín
+            </span>
+            <span class="miembro">
+                Tatiana Luna Pérez Suancha
+            </span>
+            <span class="miembro">
+                Jimmyan Sneyder Rodríguez Delgadillo
+            </span>
+            <span class="miembro">
+                Bryan Camilo Díaz Sánchez
+            </span>
+            <span class="miembro">
+                Jorge Gutiérrez Vallejo
+            </span>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
