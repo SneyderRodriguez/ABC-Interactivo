@@ -100,7 +100,7 @@ proyecto/
 
 ## 📸 Capturas de pantalla
 
-[![ABC.png](https://i.postimg.cc/mkDhzF0P/ABC.png)](https://postimg.cc/LYcmGh4S)
+![ABC-Interactivo.png](https://i.ibb.co/SXKRSF1y/ABC-Interactivo.png)
 
 ---
 
